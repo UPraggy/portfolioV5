@@ -61,6 +61,7 @@ export class PortfolioContact {
             <div class="bl-site">RAFAELMR.COM.BR</div>
           </div>
           <div class="foot">
+            <a href="https://upraggy.github.io/projetos-docs/" style={{ color: "var(--fg-2)", textDecoration: "underline", textUnderlineOffset: "3px" }}>{L === "en" ? "Project hub" : "Central de projetos"}</a>
             <span>© 2026 · RAFAEL MOREIRA RAMOS DE REZENDE</span>
             <span>BELO HORIZONTE · BR · GMT-3</span>
             <span>{tx(T.contact.footMade, L)} <span class="heart">●</span> {tx(T.contact.footIn, L)}</span>
