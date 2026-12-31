@@ -20,7 +20,7 @@ export class PortfolioHero {
         </div>
         <h1 class="hero-name">
           <a
-            href={L === 'pt' ? "./portifoliov5/static/Curriculum/rafael-mr-cv-ptbr.pdf" : "./portifoliov5/static/Curriculum/rafael-mr-cv.pdf"}
+            href={L === 'pt' ? "/portifoliov5/static/Curriculum/rafael-mr-cv-ptbr.pdf" : "/portifoliov5/static/Curriculum/rafael-mr-cv.pdf"}
             class="hero-name-link"
             target="_blank"
             rel="noopener noreferrer"
